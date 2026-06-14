@@ -1,0 +1,17 @@
+# Secret key — never commit this!
+secret.key
+
+# History log — contains plaintext messages
+history.txt
+
+# Video demo
+*.mp4
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
